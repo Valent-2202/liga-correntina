@@ -10,3 +10,10 @@
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `python liga.py`
+
+## Tabla de posiciones (implementada)
+
+`posiciones(base)` en `liga.py` ejecuta `sql/posiciones.sql` y devuelve
+`(equipo, pj, pg, pe, pp, gf, gc, dg, pts)`: victoria 3, empate 1, ordenada por
+pts, dg, gf y equipo. Los partidos sin jugar no suman. `python liga.py` la muestra
+numerada debajo de los goles por fecha. Spec: `specs/tabla-posiciones/`.
